@@ -16,7 +16,7 @@ Same data, different impression. In this synthetic example, 98 orders become 102
 npx skills add mansh1n/bogachev-viz
 ```
 
-Select your compatible agent and installation scope. Review the skill first and avoid overwriting an existing installation with the same name.
+Installation verified in a clean Codex project. Select your compatible agent and installation scope. Review the skill first and avoid overwriting an existing installation with the same name.
 
 For manual installation in Codex:
 
