@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="575" viewBox="0 0 1200 575" role="img" aria-labelledby="title desc">
+<title id="title">Same data, different impression: a misleading truncated bar chart and a corrected chart</title>
+<desc id="desc">Synthetic data of 98 and 102 orders, an increase of 4.1 percent. The left chart starts at 95 and exaggerates the change by bar length. The right chart starts at zero.</desc>
+<rect width="1200" height="575" rx="22" fill="#F4F7FA"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="52" font-size="17" font-weight="700" fill="#35636E" letter-spacing="2">BOGACHEV-VIZ / CHART AUDIT</text>
+<text x="44" y="96" font-size="35" font-weight="700" fill="#152E3A">A 4.1% increase should not look like 133%.</text>
+<rect x="44" y="126" width="540" height="383" rx="16" fill="#FFFFFF" stroke="#E0E6EB"/>
+<rect x="616" y="126" width="540" height="383" rx="16" fill="#FFFFFF" stroke="#E0E6EB"/>
+<rect x="68" y="148" width="90" height="28" rx="14" fill="#FCE8E6"/>
+<text x="113" y="168" text-anchor="middle" font-size="14" font-weight="700" fill="#9A352B">BEFORE</text>
+<text x="68" y="204" font-size="23" font-weight="700" fill="#152E3A">Orders surged?</text>
+<text x="68" y="228" font-size="15" fill="#526A76">Truncated baseline: 95 orders</text>
+<g stroke="#E3E9ED"><path d="M142 245 H550 M142 345 H550 M142 445 H550"/></g>
+<g font-size="15" fill="#526A76" text-anchor="end"><text x="130" y="250">103</text><text x="130" y="350">99</text><text x="130" y="450">95</text></g>
+<rect x="218" y="370" width="92" height="75" rx="3" fill="#B26A61"/>
+<rect x="386" y="270" width="92" height="175" rx="3" fill="#B26A61"/>
+<g font-size="20" font-weight="700" fill="#152E3A" text-anchor="middle"><text x="264" y="360">98</text><text x="432" y="260">102</text></g>
+<g font-size="16" fill="#526A76" text-anchor="middle"><text x="264" y="473">Week 1</text><text x="432" y="473">Week 2</text></g>
+<rect x="640" y="148" width="80" height="28" rx="14" fill="#DDF1E8"/>
+<text x="680" y="168" text-anchor="middle" font-size="14" font-weight="700" fill="#176A49">AFTER</text>
+<text x="640" y="204" font-size="23" font-weight="700" fill="#152E3A">Orders increased 4.1%</text>
+<text x="640" y="228" font-size="15" fill="#526A76">Zero baseline: comparable lengths</text>
+<g stroke="#E3E9ED"><path d="M714 245 H1122 M714 345 H1122 M714 445 H1122"/></g>
+<g font-size="15" fill="#526A76" text-anchor="end"><text x="702" y="250">110</text><text x="702" y="350">55</text><text x="702" y="450">0</text></g>
+<rect x="790" y="266.82" width="92" height="178.18" rx="3" fill="#A4B5BE"/>
+<rect x="958" y="259.55" width="92" height="185.45" rx="3" fill="#267C68"/>
+<g font-size="20" font-weight="700" fill="#152E3A" text-anchor="middle"><text x="836" y="256">98</text><text x="1004" y="249">102</text></g>
+<g font-size="16" fill="#526A76" text-anchor="middle"><text x="836" y="473">Week 1</text><text x="1004" y="473">Week 2</text></g>
+<text x="44" y="546" font-size="15" fill="#526A76">Synthetic example • Relative change: (102 − 98) / 98 ≈ 4.1% • The bars encode quantities, not deviations.</text>
+</g></svg>
