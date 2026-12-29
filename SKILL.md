@@ -1,6 +1,7 @@
 ---
 name: bogachev-viz
-description: Создавай, выбирай и проверяй графики, диаграммы и таблицы для аналитики, презентаций и отчётов. Используй при выборе формы визуализации, проверке шкал, долей, сравнений, выводов, подписей и визуальных искажений.
+description: Create, select, and audit charts, graphs, and tables for data analysis, dashboards, presentations, and reports. Check chart choice, axes, baselines, proportions, source data, and misleading conclusions. Создание и проверка визуализаций данных.
+license: MIT
 ---
 
 # Визуализация данных
