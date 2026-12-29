@@ -1,44 +1,60 @@
 # bogachev-viz
 
-Русскоязычный Agent Skill для создания и проверки графиков, диаграмм и таблиц. Помогает сначала разобраться в данных, затем выбрать форму, проверить вывод и довести визуализацию до понятного результата.
+English · [Русский](README.ru.md) · [MIT](LICENSE)
 
-## Для чего
+[![skills.sh](https://skills.sh/b/mansh1n/bogachev-viz)](https://skills.sh/mansh1n/bogachev-viz)
 
-- выбор графика под вопрос и аудиторию;
-- аудит аналитических слайдов и отчётов;
-- проверка процентов, шкал, знаменателей и источников;
-- подготовка читаемых графиков с воспроизводимыми расчётами.
+**Help your AI agent create charts that tell the truth.** A reusable Agent Skill for choosing, creating, and auditing data visualizations, from business dashboards to slide decks.
 
-## Установка в Codex
+![Before and after: the same data on a misleading truncated bar chart and a corrected zero-baseline chart](assets/before-after.svg)
 
-Склонируйте репозиторий в отдельную директорию навыков. Если у вас уже есть папка с этим именем, не перезаписывайте её.
+Same data, different impression. In this synthetic example, 98 orders become 102: a 4.1% increase, not a 133% surge. The visualization demonstrates the intended audit workflow; it is not a measured model benchmark.
+
+## Install
+
+```bash
+npx skills add mansh1n/bogachev-viz
+```
+
+Select your compatible agent and installation scope. Review the skill first and avoid overwriting an existing installation with the same name.
+
+For manual installation in Codex:
 
 ```bash
 mkdir -p ~/.agents/skills
 git clone https://github.com/mansh1n/bogachev-viz.git ~/.agents/skills/bogachev-viz
 ```
 
-Перезапустите сессию, чтобы навык обнаружился, и вызовите его явно: `$bogachev-viz`.
+Invoke it explicitly with `$bogachev-viz`. The current skill instructions are in Russian; the workflow is designed for multilingual AI agents and is not tied to one charting library.
 
-В других клиентах с поддержкой Agent Skills поместите папку с `SKILL.md` и её ресурсами в каталог навыков, предусмотренный вашим клиентом.
+## What it does
 
-## Примеры запросов
+- **Choose the right chart:** match the visual encoding to the question, audience, units, and time period.
+- **Audit the numbers:** catch inconsistent denominators, missing values treated as zero, truncated bar scales, and unsupported conclusions.
+- **Improve a chart:** prioritize substantive problems, propose actionable fixes, and check the rendered result.
+- **Make results reproducible:** distinguish calculations, assumptions, and source data.
 
-- «Используй $bogachev-viz. Проверь, не вводит ли этот график в заблуждение. Предложи исправления».
-- «Используй $bogachev-viz. У меня есть таблица заказов по месяцам и городам. Покажи, что изменилось и насколько».
-- «Используй $bogachev-viz. Перепроверь вывод слайда по исходным данным и подготовь новый график».
+### Try it
 
-## Структура
+> Use $bogachev-viz to audit this chart. Recalculate the claim from the original table and suggest a corrected chart.
+>
+> Choose the best visualization for monthly planned versus actual sales.
+>
+> Identify the three most consequential chart problems, then redesign the chart.
 
-- [SKILL.md](SKILL.md) — основной рабочий процесс.
-- [Выбор графика](references/chart-selection.md) — подсказки для разных аналитических вопросов.
-- [Аудит](references/audit.md) — чек-лист достоверности и читаемости.
-- [Контрольные задания](tests/cases.md) — самостоятельные примеры с вымышленными данными и ожидаемым поведением.
+## Repository layout
 
-## Источник вдохновения
+- [SKILL.md](SKILL.md) — agent workflow.
+- [Chart selection](references/chart-selection.md) — decision table for analytical questions.
+- [Audit checklist](references/audit.md) — data integrity, geometry, and readability.
+- [Evaluation cases](tests/cases.md) — eight synthetic scenarios with expected behavior, not an automated benchmark claim.
 
-Александр Богачёв. *Графики, которые убеждают всех*. 2-е дополненное и переработанное издание. АСТ, 2024. ISBN 978-5-17-157450-5. [Страница издательства](https://ast.ru/book/grafiki-kotorye-ubezhdayut-vsekh-2-e-dopolnennoe-i-pererabotannoe-izdanie-874030/).
+## Inspiration and attribution
 
-Это независимая практическая адаптация для AI-агентов, не официальный продукт автора или издательства и не замена книге. Здесь нет текста, сканов, иллюстраций или исходных примеров из книги. Формулировки, практические задания и наборы данных подготовлены для этого репозитория.
+Inspired by Alexander Bogachev’s book *Charts That Convince Everyone* (Графики, которые убеждают всех), 2nd revised and expanded edition, AST, 2024, ISBN 978-5-17-157450-5. [Publisher’s page](https://ast.ru/book/grafiki-kotorye-ubezhdayut-vsekh-2-e-dopolnennoe-i-pererabotannoe-izdanie-874030/).
 
-Для работы скачивать книгу не требуется.
+This is an independent Agent Skill, not an official product or endorsement by the author or publisher. It includes original instructions and synthetic examples, not the book’s text, scans, or illustrations. A copy of the book is not required.
+
+## License and feedback
+
+[MIT](LICENSE) applies to the original materials in this repository. If the skill helps you, consider starring the repo or sharing a chart-audit case in Issues.
